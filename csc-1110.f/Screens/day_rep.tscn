@@ -7,9 +7,12 @@
 [ext_resource type="Texture2D" uid="uid://dxcxj8apxxgp3" path="res://IMG/Temp_purp.png" id="5_pnin7"]
 [ext_resource type="Texture2D" uid="uid://c2yu66kdcd4jq" path="res://IMG/Temp_red.png" id="6_tqnht"]
 [ext_resource type="Texture2D" uid="uid://cst2ff4f7wo6g" path="res://IMG/Temp_white.png" id="7_3bb6j"]
+[ext_resource type="Texture2D" uid="uid://chbucdmywuddr" path="res://IMG/WhatsApp Image 2026-11-20 at 3.29.44 PM.jpeg" id="8_0b0ey"]
 [ext_resource type="Script" uid="uid://dj42r45mp5kkm" path="res://Screens/Script/day_rep.gd" id="8_ynhex"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_xrivr"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xrivr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0ur5g"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -66,9 +69,23 @@ animations = [{
 "loop": 1,
 "name": &"6",
 "speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_0b0ey")
+}],
+"loop": 1,
+"name": &"7",
+"speed": 5.0
 }]
 
-[node name="Day_rep" type="AnimatedSprite2D" unique_id=1904186963]
-sprite_frames = SubResource("SpriteFrames_xrivr")
-animation = &"1"
+[node name="Day_rep" type="RigidBody2D" unique_id=653184796]
+gravity_scale = 0.0
 script = ExtResource("8_ynhex")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=576807614]
+shape = SubResource("RectangleShape2D_xrivr")
+
+[node name="Day_spr" type="AnimatedSprite2D" parent="." unique_id=177815509]
+sprite_frames = SubResource("SpriteFrames_0ur5g")
+animation = &"7"

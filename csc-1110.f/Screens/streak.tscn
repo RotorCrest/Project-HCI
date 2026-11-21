@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://6ne400xm3f7i"]
 
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_57lvk"]
+[ext_resource type="PackedScene" uid="uid://b8ipkvkeylhl1" path="res://Screens/day_rep.tscn" id="2_57lvk"]
 
 [sub_resource type="Theme" id="Theme_13qdw"]
 
@@ -11,3 +12,5 @@ script = ExtResource("1_57lvk")
 offset_right = 400.0
 offset_bottom = 104.0
 theme = SubResource("Theme_13qdw")
+
+[node name="Day_rep" parent="." unique_id=653184796 instance=ExtResource("2_57lvk")]
