@@ -19,4 +19,3 @@ func day_pass(by):
 		day = -1
 	$Day_spr.play()
 	move_local_x(35)
-	print(day)

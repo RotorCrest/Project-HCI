@@ -11,7 +11,8 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	pass
+	if Input.is_action_just_pressed("LeftC"):
+		_day_up(1)
 
 
 func _day_up(up) -> void:
@@ -31,5 +32,5 @@ func _on_streak_reset() -> void:
 		spawn()
 
 func spawn():
-	var spawn = preload("res://Screens/day_rep.tscn").instantiate()
-	$PanelContainer/SpawnP.add_child(spawn)
+	var tile = preload("res://Screens/day_rep.tscn").instantiate()
+	$PanelContainer/SpawnP.add_child(tile)
