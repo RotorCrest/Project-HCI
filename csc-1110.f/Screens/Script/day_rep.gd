@@ -10,10 +10,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("LeftC"):
-		day_pass(1)
-	if Input.is_action_just_pressed("RightC"):
-		queue_free()
+	pass
 
 func day_pass(by):
 	day += by
@@ -22,3 +19,4 @@ func day_pass(by):
 		day = -1
 	$Day_spr.play()
 	move_local_x(35)
+	print(day)

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://6ne400xm3f7i"]
 
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_57lvk"]
-[ext_resource type="Texture2D" uid="uid://wpev3lln5kvg" path="res://IMG/Temp_blue.png" id="3_drk7y"]
+[ext_resource type="PackedScene" uid="uid://b8ipkvkeylhl1" path="res://Screens/day_rep.tscn" id="2_57lvk"]
 
 [sub_resource type="Theme" id="Theme_13qdw"]
 
@@ -11,39 +11,34 @@ script = ExtResource("1_57lvk")
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=1290999782]
 offset_right = 400.0
 offset_bottom = 104.0
+size_flags_vertical = 0
 
 [node name="Panel" type="Panel" parent="PanelContainer" unique_id=1150148638]
 layout_mode = 2
 theme = SubResource("Theme_13qdw")
 
-[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=805265062]
-offset_left = 16.0
-offset_top = 40.0
-offset_right = 384.0
-offset_bottom = 96.0
-scroll_hint_mode = 1
-tile_scroll_hint = true
+[node name="SpawnP" type="Node2D" parent="PanelContainer" unique_id=64191351]
+position = Vector2(-16, 80)
 
-[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=1516475301]
+[node name="Day_rep" parent="PanelContainer/SpawnP" unique_id=653184796 instance=ExtResource("2_57lvk")]
+
+[node name="Label" type="Label" parent="PanelContainer" unique_id=312899404]
 layout_mode = 2
-columns = 7
+text = " 1 day streak"
 
-[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=1717510655]
-position = Vector2(23.999998, 23.999998)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("3_drk7y")
+[node name="+day" type="Button" parent="." unique_id=1534175050]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 92.0
+offset_bottom = 39.0
+text = "Add 1 day"
 
-[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=1544222207]
-position = Vector2(63.999992, 23.999998)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("3_drk7y")
+[node name="-day" type="Button" parent="." unique_id=836455210]
+offset_left = 104.0
+offset_top = 8.0
+offset_right = 188.0
+offset_bottom = 39.0
+text = "Reset Streak"
 
-[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=489591158]
-position = Vector2(103.99999, 23.999998)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("3_drk7y")
-
-[node name="Sprite2D4" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=465484829]
-position = Vector2(143.99998, 23.999998)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("3_drk7y")
+[connection signal="button_down" from="+day" to="." method="_day_up" binds= [1]]
+[connection signal="button_down" from="-day" to="." method="_on_streak_reset"]
