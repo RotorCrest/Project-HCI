@@ -16,8 +16,9 @@ func _process(delta: float) -> void:
 		queue_free()
 
 func day_pass(by):
-	$Day_spr.animation = str(day)
 	day += by
-	if day == 7:
-		day = 0
+	$Day_spr.animation = str(day)
+	if day == 6:
+		day = -1
 	$Day_spr.play()
+	move_local_x(35)

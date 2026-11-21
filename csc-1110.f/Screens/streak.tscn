@@ -1,16 +1,49 @@
 [gd_scene format=3 uid="uid://6ne400xm3f7i"]
 
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_57lvk"]
-[ext_resource type="PackedScene" uid="uid://b8ipkvkeylhl1" path="res://Screens/day_rep.tscn" id="2_57lvk"]
+[ext_resource type="Texture2D" uid="uid://wpev3lln5kvg" path="res://IMG/Temp_blue.png" id="3_drk7y"]
 
 [sub_resource type="Theme" id="Theme_13qdw"]
 
 [node name="Streak" type="CanvasLayer" unique_id=34568380]
 script = ExtResource("1_57lvk")
 
-[node name="Panel" type="Panel" parent="." unique_id=1150148638]
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=1290999782]
 offset_right = 400.0
 offset_bottom = 104.0
+
+[node name="Panel" type="Panel" parent="PanelContainer" unique_id=1150148638]
+layout_mode = 2
 theme = SubResource("Theme_13qdw")
 
-[node name="Day_rep" parent="." unique_id=653184796 instance=ExtResource("2_57lvk")]
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=805265062]
+offset_left = 16.0
+offset_top = 40.0
+offset_right = 384.0
+offset_bottom = 96.0
+scroll_hint_mode = 1
+tile_scroll_hint = true
+
+[node name="GridContainer" type="GridContainer" parent="ScrollContainer" unique_id=1516475301]
+layout_mode = 2
+columns = 7
+
+[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=1717510655]
+position = Vector2(23.999998, 23.999998)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_drk7y")
+
+[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=1544222207]
+position = Vector2(63.999992, 23.999998)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_drk7y")
+
+[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=489591158]
+position = Vector2(103.99999, 23.999998)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_drk7y")
+
+[node name="Sprite2D4" type="Sprite2D" parent="ScrollContainer/GridContainer" unique_id=465484829]
+position = Vector2(143.99998, 23.999998)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("3_drk7y")

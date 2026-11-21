@@ -81,11 +81,13 @@ animations = [{
 
 [node name="Day_rep" type="RigidBody2D" unique_id=653184796]
 gravity_scale = 0.0
+freeze = true
 script = ExtResource("8_ynhex")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=576807614]
 shape = SubResource("RectangleShape2D_xrivr")
 
 [node name="Day_spr" type="AnimatedSprite2D" parent="." unique_id=177815509]
+scale = Vector2(0.06, 0.04)
 sprite_frames = SubResource("SpriteFrames_0ur5g")
 animation = &"7"
