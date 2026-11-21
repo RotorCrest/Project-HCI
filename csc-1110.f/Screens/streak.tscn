@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://6ne400xm3f7i"]
 
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_082vo"]
+[ext_resource type="Theme" uid="uid://768unjhdqfho" path="res://IMG/The_theme.tres" id="2_hubf8"]
+[ext_resource type="PackedScene" uid="uid://c16qt0j23rcag" path="res://Screens/day_check.tscn" id="2_olaax"]
 
 [sub_resource type="Theme" id="Theme_13qdw"]
 
@@ -19,6 +21,7 @@ CheckBox/icons/radio_unchecked = SubResource("DPITexture_8txl2")
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b1lj4"]
 
 [node name="Streak" type="Control" unique_id=236595665]
+visibility_layer = 2
 custom_minimum_size = Vector2(12, 12)
 layout_mode = 3
 anchor_right = 0.9
@@ -29,6 +32,7 @@ script = ExtResource("1_082vo")
 metadata/_edit_use_anchors_ = true
 
 [node name="WholeContainer" type="CenterContainer" parent="." unique_id=323935305]
+visibility_layer = 2
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -36,20 +40,64 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ScrollContainer" type="ScrollContainer" parent="WholeContainer" unique_id=1757359733]
-layout_mode = 2
-
-[node name="DayContainer" type="GridContainer" parent="WholeContainer/ScrollContainer" unique_id=1323894027]
-layout_mode = 2
-
 [node name="Panel" type="Panel" parent="WholeContainer" unique_id=873883896]
+visibility_layer = 2
 custom_minimum_size = Vector2(432, 108.00001)
 layout_mode = 2
 theme = SubResource("Theme_xrivr")
 theme_override_styles/panel = SubResource("StyleBoxFlat_b1lj4")
 
 [node name="Label" type="Label" parent="WholeContainer/Panel" unique_id=915895078]
+visibility_layer = 2
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 108.0
+offset_bottom = 31.0
 text = " # day streak"
+
+[node name="+day" type="Button" parent="WholeContainer/Panel" unique_id=205624065]
+visibility_layer = 2
+layout_mode = 0
+offset_left = 128.0
+offset_right = 212.0
+offset_bottom = 31.0
+text = "Add 1 day"
+
+[node name="+week" type="Button" parent="WholeContainer/Panel" unique_id=979276582]
+visibility_layer = 2
+layout_mode = 0
+offset_left = 224.0
+offset_right = 316.0
+offset_bottom = 31.0
+text = "Add 7 days"
+
+[node name="Reset" type="Button" parent="WholeContainer/Panel" unique_id=718006487]
+visibility_layer = 2
+layout_mode = 0
+offset_left = 328.0
+offset_right = 433.0
+offset_bottom = 31.0
+text = "Reset Streak"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="WholeContainer" unique_id=1757359733]
+visibility_layer = 2
+custom_minimum_size = Vector2(360, 36)
+clip_contents = false
+layout_mode = 2
+theme = ExtResource("2_hubf8")
+
+[node name="DayContainer" type="HBoxContainer" parent="WholeContainer/ScrollContainer" unique_id=476599198]
+visibility_layer = 2
+custom_minimum_size = Vector2(36, 26)
+layout_mode = 2
+
+[node name="DayCheck" parent="WholeContainer/ScrollContainer/DayContainer" unique_id=938885952 instance=ExtResource("2_olaax")]
+visibility_layer = 15
+layout_mode = 2
+size_flags_horizontal = 3
+expand_mode = 5
+
+[connection signal="button_down" from="WholeContainer/Panel/+day" to="." method="_day_up" binds= [1]]
+[connection signal="button_down" from="WholeContainer/Panel/+week" to="." method="_day_up" binds= [7]]
+[connection signal="button_down" from="WholeContainer/Panel/Reset" to="." method="_on_streak_reset"]
