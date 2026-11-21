@@ -17,14 +17,17 @@ size_flags_vertical = 0
 layout_mode = 2
 theme = SubResource("Theme_13qdw")
 
-[node name="SpawnP" type="Node2D" parent="PanelContainer" unique_id=64191351]
-position = Vector2(-16, 80)
-
-[node name="Day_rep" parent="PanelContainer/SpawnP" unique_id=653184796 instance=ExtResource("2_57lvk")]
-
 [node name="Label" type="Label" parent="PanelContainer" unique_id=312899404]
 layout_mode = 2
 text = " 1 day streak"
+
+[node name="DayContainer" type="ScrollContainer" parent="PanelContainer" unique_id=1442284935]
+layout_mode = 2
+
+[node name="SpawnP" type="Node2D" parent="PanelContainer/DayContainer" unique_id=64191351]
+position = Vector2(-16, 80)
+
+[node name="Day_rep" parent="PanelContainer/DayContainer/SpawnP" unique_id=653184796 instance=ExtResource("2_57lvk")]
 
 [node name="+day" type="Button" parent="." unique_id=1534175050]
 offset_left = 8.0
