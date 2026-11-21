@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://brflhqcmhqwc8"]
+
+[ext_resource type="PackedScene" uid="uid://bgntfvbr17f8h" path="res://Screens/TL.tscn" id="1_86nx6"]
+[ext_resource type="PackedScene" uid="uid://bw5lyvnfrv0du" path="res://Screens/TR.tscn" id="2_tiklv"]
+
+[node name="Home" type="Node2D" unique_id=190838936]
+
+[node name="Topleft" parent="." unique_id=2042205822 instance=ExtResource("1_86nx6")]
+
+[node name="TopRight" parent="." unique_id=1545009887 instance=ExtResource("2_tiklv")]

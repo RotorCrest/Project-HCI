@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://bgntfvbr17f8h"]
+
+[ext_resource type="Script" uid="uid://code1gwc1svrl" path="res://Screens/Script/TopLeft.gd" id="1_sqbvc"]
+[ext_resource type="Texture2D" uid="uid://chbucdmywuddr" path="res://IMG/WhatsApp Image 2026-11-20 at 3.29.44 PM.jpeg" id="2_m0x64"]
+
+[sub_resource type="Theme" id="Theme_86nx6"]
+
+[sub_resource type="Theme" id="Theme_jfruw"]
+
+[sub_resource type="Theme" id="Theme_tiklv"]
+
+[node name="Topleft" type="CanvasLayer" unique_id=2042205822]
+script = ExtResource("1_sqbvc")
+
+[node name="TL" type="Label" parent="." unique_id=1762070311]
+offset_left = 48.0
+offset_top = 8.0
+offset_right = 88.0
+offset_bottom = 31.0
+theme = SubResource("Theme_86nx6")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Null"
+
+[node name="TLp" type="TextureRect" parent="." unique_id=474881783]
+offset_left = 7.9999995
+offset_top = 7.9999995
+offset_right = 328.0
+offset_bottom = 328.0
+scale = Vector2(0.1, 0.1)
+theme = SubResource("Theme_jfruw")
+texture = ExtResource("2_m0x64")
+expand_mode = 1
+
+[node name="SubT" type="Label" parent="." unique_id=1902464116]
+custom_minimum_size = Vector2(21, 12)
+custom_maximum_size = Vector2(213, 1324)
+offset_left = 8.0
+offset_top = 56.0
+offset_right = 221.0
+offset_bottom = 131.0
+theme = SubResource("Theme_tiklv")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Hydro Dragon, Hydro Dragon.
+Please don't cry."
+autowrap_mode = 2
