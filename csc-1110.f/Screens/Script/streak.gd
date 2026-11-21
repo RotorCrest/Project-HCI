@@ -1,36 +1,34 @@
 extends CanvasLayer
 
-var streak
-var lenght
+var streak = 1
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	streak = 1
-	$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
+	update()
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_just_pressed("LeftC"):
-		_day_up(1)
-
+	pass
 
 func _day_up(up) -> void:
+	var sub = 0
 	streak += up
-	$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
-	spawn()
-	$PanelContainer/SpawnP/Day_rep.day_pass(1)
-
+	while not(sub == up):
+		update()
+		spawn()
+		$PanelContainer/SpawnP/Day_rep.day_pass(1)
+		sub += 1
 
 func _on_streak_reset() -> void:
 	if streak == 1:
 		pass
 	else:
-		$PanelContainer/SpawnP/Day_rep.queue_free()
+		$PanelContainer/SpawnP/Day_rep.delet()
 		streak = 1
-		$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
-		spawn()
+		update()
+
+func update():
+	$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
 
 func spawn():
 	var tile = preload("res://Screens/day_rep.tscn").instantiate()
 	$PanelContainer/SpawnP.add_child(tile)
+	pass

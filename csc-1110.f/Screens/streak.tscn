@@ -34,11 +34,19 @@ offset_bottom = 39.0
 text = "Add 1 day"
 
 [node name="-day" type="Button" parent="." unique_id=836455210]
+offset_left = 200.0
+offset_top = 8.0
+offset_right = 305.0
+offset_bottom = 39.0
+text = "Reset Streak"
+
+[node name="+7day" type="Button" parent="." unique_id=2077684388]
 offset_left = 104.0
 offset_top = 8.0
 offset_right = 188.0
 offset_bottom = 39.0
-text = "Reset Streak"
+text = "Add 7 day"
 
 [connection signal="button_down" from="+day" to="." method="_day_up" binds= [1]]
 [connection signal="button_down" from="-day" to="." method="_on_streak_reset"]
+[connection signal="button_down" from="+7day" to="." method="_day_up" binds= [7]]
