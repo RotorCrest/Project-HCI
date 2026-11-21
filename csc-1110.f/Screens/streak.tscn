@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://6ne400xm3f7i"]
 
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_57lvk"]
-[ext_resource type="Texture2D" uid="uid://c2yu66kdcd4jq" path="res://IMG/Temp_red.png" id="2_57lvk"]
 
 [sub_resource type="Theme" id="Theme_13qdw"]
 
@@ -10,42 +9,11 @@ script = ExtResource("1_57lvk")
 
 [node name="Panel" type="Panel" parent="." unique_id=1150148638]
 offset_right = 400.0
-offset_bottom = 100.0
+offset_bottom = 104.0
 theme = SubResource("Theme_13qdw")
 
-[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1115661879]
-offset_left = 16.0
-offset_top = 25.0
-offset_right = 384.0
-offset_bottom = 75.0
-size_flags_vertical = 4
-follow_focus = true
-vertical_scroll_mode = 0
-
-[node name="DayContainer" type="HBoxContainer" parent="ScrollContainer" unique_id=214615293]
-layout_mode = 2
-size_flags_vertical = 4
-alignment = 1
-
-[node name="HSlider" type="HSlider" parent="ScrollContainer/DayContainer" unique_id=591886291]
-layout_mode = 2
-
-[node name="Sprite2D" type="Sprite2D" parent="ScrollContainer/DayContainer" unique_id=583475561]
-position = Vector2(104, 23)
-scale = Vector2(2, 2)
-texture = ExtResource("2_57lvk")
-
-[node name="Sprite2D2" type="Sprite2D" parent="ScrollContainer/DayContainer" unique_id=1872616797]
-position = Vector2(120, 31.000004)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_57lvk")
-
-[node name="Sprite2D3" type="Sprite2D" parent="ScrollContainer/DayContainer" unique_id=1724098506]
-position = Vector2(400, 31.000004)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_57lvk")
-
-[node name="Sprite2D4" type="Sprite2D" parent="ScrollContainer/DayContainer" unique_id=95629408]
-position = Vector2(296, 31.000015)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("2_57lvk")
+[node name="GridContainer" type="GridContainer" parent="." unique_id=676221286]
+offset_left = 8.0
+offset_top = 16.0
+offset_right = 392.0
+offset_bottom = 88.0
