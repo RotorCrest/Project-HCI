@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c16qt0j23rcag"]
+
+[ext_resource type="Theme" uid="uid://768unjhdqfho" path="res://IMG/The_theme.tres" id="1_8erwk"]
+[ext_resource type="Script" uid="uid://buxquibaghmje" path="res://Screens/Script/day_check.gd" id="2_bsy5w"]
+
+[sub_resource type="ButtonGroup" id="ButtonGroup_b1lj4"]
+
+[node name="DayCheck" type="CheckBox" unique_id=191640235]
+offset_right = 24.0
+offset_bottom = 24.0
+theme = ExtResource("1_8erwk")
+button_group = SubResource("ButtonGroup_b1lj4")
+text = "A day of the week"
+script = ExtResource("2_bsy5w")

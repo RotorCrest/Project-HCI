@@ -1,24 +1,15 @@
-extends RigidBody2D
+extends CheckBox
 
-var day
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	day = 0
-	day_pass(0)
+	day_text(1)
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
-func day_pass(by):
-	day += by
-	$Day_spr.animation = str(day)
-	if day == 6:
-		day = -1
-	$Day_spr.play()
-	move_local_x(35)
-
-func delet():
-	queue_free()
+func day_text(chby):
+	var week = ['Monday', 'Tuesday', 'Wednesday']
+	print(week.pick_random())

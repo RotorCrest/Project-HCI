@@ -1,0 +1,77 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dcaol1go30nsu"]
+
+[ext_resource type="Texture2D" uid="uid://wpev3lln5kvg" path="res://IMG/Temp_blue.png" id="1_whwgu"]
+[ext_resource type="Texture2D" uid="uid://bp1qxvxymprqq" path="res://IMG/Temp_green.png" id="2_k6607"]
+[ext_resource type="Texture2D" uid="uid://bgqvpag6xig6i" path="res://IMG/Temp_lime.png" id="3_rkcsj"]
+[ext_resource type="Texture2D" uid="uid://dvbs1ys3cypih" path="res://IMG/Temp_maroon.png" id="4_6msnw"]
+[ext_resource type="Texture2D" uid="uid://dxcxj8apxxgp3" path="res://IMG/Temp_purp.png" id="5_76o1c"]
+[ext_resource type="Texture2D" uid="uid://c2yu66kdcd4jq" path="res://IMG/Temp_red.png" id="6_caoag"]
+[ext_resource type="Texture2D" uid="uid://cst2ff4f7wo6g" path="res://IMG/Temp_white.png" id="7_eovja"]
+[ext_resource type="Texture2D" uid="uid://chbucdmywuddr" path="res://IMG/WhatsApp Image 2026-11-20 at 3.29.44 PM.jpeg" id="8_btmv2"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_whwgu")
+}],
+"loop": 1,
+"name": &"0",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_k6607")
+}],
+"loop": 1,
+"name": &"1",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_rkcsj")
+}],
+"loop": 1,
+"name": &"2",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_6msnw")
+}],
+"loop": 1,
+"name": &"3",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_76o1c")
+}],
+"loop": 1,
+"name": &"4",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_caoag")
+}],
+"loop": 1,
+"name": &"5",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_eovja")
+}],
+"loop": 1,
+"name": &"6",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_btmv2")
+}],
+"loop": 1,
+"name": &"7",
+"speed": 5.0
+}]
