@@ -60,12 +60,13 @@ text = " # day streak"
 [node name="+day" type="Button" parent="WholeContainer/Panel" unique_id=205624065]
 visibility_layer = 2
 layout_mode = 0
-offset_left = 128.0
-offset_right = 212.0
+offset_left = 240.0
+offset_right = 324.0
 offset_bottom = 31.0
 text = "Add 1 day"
 
 [node name="+week" type="Button" parent="WholeContainer/Panel" unique_id=979276582]
+visible = false
 visibility_layer = 2
 layout_mode = 0
 offset_left = 224.0
