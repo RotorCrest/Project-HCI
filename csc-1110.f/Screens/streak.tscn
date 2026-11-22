@@ -83,10 +83,11 @@ offset_bottom = 31.0
 text = "Reset Streak"
 
 [node name="ScrollContainer" type="ScrollContainer" parent="WholeContainer" unique_id=1757359733]
-visibility_layer = 2
-custom_minimum_size = Vector2(360, 36)
-clip_contents = false
+light_mask = 783
+custom_minimum_size = Vector2(360, 48)
 layout_mode = 2
+offset_transform_enabled = true
+offset_transform_position = Vector2(0, 8)
 theme = ExtResource("2_hubf8")
 scroll_horizontal_by_default = true
 scroll_hint_mode = 1

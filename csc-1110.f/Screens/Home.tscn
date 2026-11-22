@@ -2,9 +2,16 @@
 
 [ext_resource type="PackedScene" uid="uid://bgntfvbr17f8h" path="res://Screens/TL.tscn" id="1_86nx6"]
 [ext_resource type="PackedScene" uid="uid://bw5lyvnfrv0du" path="res://Screens/TR.tscn" id="2_tiklv"]
+[ext_resource type="PackedScene" uid="uid://6ne400xm3f7i" path="res://Screens/Streak.tscn" id="3_tiklv"]
 
 [node name="Home" type="Node2D" unique_id=190838936]
 
 [node name="Topleft" parent="." unique_id=2042205822 instance=ExtResource("1_86nx6")]
 
 [node name="TopRight" parent="." unique_id=1545009887 instance=ExtResource("2_tiklv")]
+
+[node name="Streak" parent="." unique_id=236595665 instance=ExtResource("3_tiklv")]
+offset_left = 232.0
+offset_top = 232.0
+offset_right = 244.0
+offset_bottom = 244.0

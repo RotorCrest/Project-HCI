@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://wpev3lln5kvg" path="res://IMG/Temp_blue.png" id="2_k8dw3"]
 
 [node name="Day_Check" type="TextureRect" unique_id=938885952]
-custom_minimum_size = Vector2(26, 18)
+custom_minimum_size = Vector2(26, 20)
 offset_right = 12.0
 offset_bottom = 8.0
 size_flags_horizontal = 3
