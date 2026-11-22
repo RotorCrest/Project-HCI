@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://6ne400xm3f7i"]
+[gd_scene format=3 uid="uid://c6dus8amn6g0"]
 
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_082vo"]
 [ext_resource type="Theme" uid="uid://768unjhdqfho" path="res://IMG/The_theme.tres" id="2_hubf8"]
