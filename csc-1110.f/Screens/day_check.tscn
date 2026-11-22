@@ -4,19 +4,21 @@
 [ext_resource type="Script" uid="uid://buxquibaghmje" path="res://Screens/Script/day_check.gd" id="2_bsy5w"]
 [ext_resource type="Texture2D" uid="uid://wpev3lln5kvg" path="res://IMG/Temp_blue.png" id="2_k8dw3"]
 
-[node name="DayCheck" type="TextureRect" unique_id=938885952]
-offset_right = 40.0
-offset_bottom = 24.0
+[node name="Day_Check" type="TextureRect" unique_id=938885952]
+custom_minimum_size = Vector2(26, 18)
+offset_right = 12.0
+offset_bottom = 8.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
 theme = ExtResource("1_8erwk")
 texture = ExtResource("2_k8dw3")
-expand_mode = 1
+expand_mode = 2
 script = ExtResource("2_bsy5w")
 
 [node name="Day_$" type="Label" parent="." unique_id=898997585]
 layout_mode = 0
-offset_top = 32.0
 offset_right = 40.0
-offset_bottom = 211.0
+offset_bottom = 179.0
 text = "Mon
 Tue
 Wed
@@ -24,3 +26,4 @@ Thr
 Fri
 Sat
 Sun"
+horizontal_alignment = 1

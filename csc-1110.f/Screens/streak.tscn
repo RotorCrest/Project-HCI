@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://ducuaedxsjpvo" path="res://Screens/Script/streak.gd" id="1_082vo"]
 [ext_resource type="Theme" uid="uid://768unjhdqfho" path="res://IMG/The_theme.tres" id="2_hubf8"]
 [ext_resource type="PackedScene" uid="uid://c16qt0j23rcag" path="res://Screens/day_check.tscn" id="2_olaax"]
+[ext_resource type="Script" uid="uid://bfpgpyo88jacs" path="res://Screens/Script/day_container.gd" id="3_cmndm"]
 
 [sub_resource type="Theme" id="Theme_13qdw"]
 
@@ -86,18 +87,20 @@ custom_minimum_size = Vector2(360, 36)
 clip_contents = false
 layout_mode = 2
 theme = ExtResource("2_hubf8")
+scroll_horizontal_by_default = true
+scroll_hint_mode = 1
 
-[node name="DayContainer" type="HBoxContainer" parent="WholeContainer/ScrollContainer" unique_id=476599198]
-visibility_layer = 2
-custom_minimum_size = Vector2(36, 26)
-layout_mode = 2
-
-[node name="DayCheck" parent="WholeContainer/ScrollContainer/DayContainer" unique_id=938885952 instance=ExtResource("2_olaax")]
-visibility_layer = 15
+[node name="DayContainer" type="GridContainer" parent="WholeContainer/ScrollContainer" unique_id=1873351893]
 layout_mode = 2
 size_flags_horizontal = 3
-expand_mode = 5
+size_flags_vertical = 3
+columns = 7
+script = ExtResource("3_cmndm")
+
+[node name="Day_Check" parent="WholeContainer/ScrollContainer/DayContainer" unique_id=938885952 instance=ExtResource("2_olaax")]
+layout_mode = 2
 
 [connection signal="button_down" from="WholeContainer/Panel/+day" to="." method="_day_up" binds= [1]]
 [connection signal="button_down" from="WholeContainer/Panel/+week" to="." method="_day_up" binds= [7]]
 [connection signal="button_down" from="WholeContainer/Panel/Reset" to="." method="_on_streak_reset"]
+[connection signal="button_down" from="WholeContainer/Panel/Reset" to="WholeContainer/ScrollContainer/DayContainer/Day_Check" method="_on_reset_button_down"]
