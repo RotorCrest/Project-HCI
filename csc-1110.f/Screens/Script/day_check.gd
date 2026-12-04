@@ -1,22 +1,18 @@
-extends RigidBody2D
+extends TextureRect
 
-var day
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	day = 0
-	day_pass(0)
+	day_text(0)
+	texture = preload("res://IMG/Temp_blue.png")
+	hide()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
-func day_pass(by):
-	day += by
-	$Day_spr.animation = str(day)
-	if day == 6:
-		day = -1
-	$Day_spr.play()
-	move_local_x(35)
-	print(day)
+func day_text(chby):
+	show()
+	$"Day_$".text = str(chby + 1)
+	texture = preload("res://IMG/Temp_purp.png")

@@ -1,35 +1,35 @@
-extends CanvasLayer
+extends Control
 
-var streak
-var lenght
+var streak = 0
+var sub = 0
 
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	streak = 1
-	$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
+	_day_up(1)
+	update()
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
 
-
 func _day_up(up) -> void:
 	streak += up
-	$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
-	spawn()
-	$PanelContainer/SpawnP/Day_rep.day_pass(1)
-
+	update()
+	update_day_text(up, streak)
 
 func _on_streak_reset() -> void:
-	if streak == 1:
-		pass
-	else:
-		$PanelContainer/SpawnP/Day_rep.queue_free()
+	if not(streak == 1):
+		reset(streak)
 		streak = 1
-		$PanelContainer/Label.text =  "  " + str(streak) + ' day streak'
+		update()
 		spawn()
 
+func update():
+	$WholeContainer/Panel/Label.text =  "  " + str(streak-1) + ' day streak'
+
 func spawn():
-	var spawn = preload("res://Screens/day_rep.tscn").instantiate()
-	$PanelContainer/SpawnP.add_child(spawn)
+	$WholeContainer/ScrollContainer/DayContainer.spawn()
+
+func update_day_text(up, streak):
+	$WholeContainer/ScrollContainer/DayContainer.up_day_text(up, streak)
+
+func reset(final):
+	$WholeContainer/ScrollContainer/DayContainer.reset(final)
